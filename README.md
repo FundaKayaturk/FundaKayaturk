@@ -1,12 +1,5 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=180&section=header&text=Funda%20Kayat%C3%BCrk&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineer%20%E2%80%A2%20Full%20Stack%20%26%20iOS%20Developer&descAlignY=56&descSize=18" alt="Funda Kayatürk" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://github.com/FundaKayaturk">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7F5AF0&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Funda+%F0%9F%91%8B;I+build+web+apps+with+Django+%26+Vue;Currently+building+an+iOS+game+in+SwiftUI+%F0%9F%8E%B5;AI+%26+ML+enthusiast+%F0%9F%8C%8A" alt="Typing SVG">
-  </a>
+  <img src="assets/header.svg" alt="Funda Kayatürk: Computer Engineer, Full Stack &amp; iOS Developer" width="100%">
 </p>
 
 <p align="center">
@@ -66,11 +59,12 @@ a real-time quiz app, and an emoji song guessing game for iPhone.
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=FundaKayaturk&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FundaKayaturk&layout=compact&theme=radical&hide_border=true" alt="Top languages">
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=FundaKayaturk&theme=radical&hide_border=true" alt="GitHub streak">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=100&section=footer" width="100%">
+## 📫 Contact
+
+<a href="https://www.linkedin.com/in/fundakayaturk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>

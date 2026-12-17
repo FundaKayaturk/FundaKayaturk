@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7F5AF0"/>
+      <stop offset="1" stop-color="#2CB67D"/>
+    </linearGradient>
+    <style>
+      .name{font:700 46px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}
+      .sub{font:500 20px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;opacity:.92}
+      .line{font:500 17px 'Courier New',monospace;fill:#fff;opacity:0}
+      .l1{animation:show 12s infinite 0s}
+      .l2{animation:show 12s infinite 4s}
+      .l3{animation:show 12s infinite 8s}
+      @keyframes show{0%{opacity:0}4%{opacity:1}30%{opacity:1}34%{opacity:0}100%{opacity:0}}
+      .fade{animation:fade 1.2s ease-out both}
+      @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    </style>
+  </defs>
+  <path fill="url(#g)" d="M0 0H900V170C780 205 660 215 520 190C380 165 260 160 140 185C80 197 30 200 0 195Z"/>
+  <path fill="url(#g)" opacity=".35" d="M0 195C120 215 260 225 420 205C580 185 720 175 900 200V230H0Z"/>
+  <g class="fade">
+    <text class="name" x="450" y="78" text-anchor="middle">Funda Kayatürk</text>
+    <text class="sub" x="450" y="112" text-anchor="middle">Computer Engineer · Full Stack &amp; iOS Developer</text>
+  </g>
+  <text class="line l1" x="450" y="148" text-anchor="middle">&gt; Hi, I'm Funda 👋</text>
+  <text class="line l2" x="450" y="148" text-anchor="middle">&gt; building web apps with Django &amp; Vue</text>
+  <text class="line l3" x="450" y="148" text-anchor="middle">&gt; making an emoji song game in SwiftUI 🎵</text>
+</svg>
